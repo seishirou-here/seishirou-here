@@ -4,9 +4,9 @@ I'm a Junior Front-End Developer passionate about creating beautiful and functio
 
 <div align="center">
   
-[![GitHub followers](https://img.shields.io/github/followers/Danndifadila?style=social)](https://github.com/Danndifadila)
-[![Years Badge](https://badges.pufler.dev/years/Danndifadila)](https://github.com/Danndifadila)
-[![Repos Badge](https://badges.pufler.dev/repos/Danndifadila)](https://github.com/Danndifadila)
+[![GitHub followers](https://img.shields.io/github/followers/seishirou-here?style=social)](https://github.com/seishirou-here)
+[![Years Badge](https://badges.pufler.dev/years/seishirou-here)](https://github.com/seishirou-here)
+[![Repos Badge](https://badges.pufler.dev/repos/seishirou-here)](https://github.com/seishirou-here)
 
 </div>
 
@@ -31,11 +31,11 @@ I'm a Junior Front-End Developer passionate about creating beautiful and functio
 
 <div align="center">
   
-![Danndi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Danndifadila&show_icons=true&theme=tokyonight)
+![Danndi's GitHub stats](https://github-readme-stats.vercel.app/api?username=seishirou-here&show_icons=true&theme=tokyonight)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Danndifadila&layout=compact&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=seishirou-here&layout=compact&theme=tokyonight)
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Danndifadila&theme=tokyonight)](https://git.io/streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=seishirou-here&theme=tokyonight)](https://git.io/streak-stats)
 
 </div>
 
@@ -73,15 +73,15 @@ Feel free to reach out if you'd like to collaborate on projects or just chat abo
 
 ## 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=Danndifadila&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=seishirou-here&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
 
 ---
 
 <div align="center">
   
 ### Profile Views
-![Profile Views](https://komarev.com/ghpvc/?username=Danndifadila&color=blueviolet)
+![Profile Views](https://komarev.com/ghpvc/?username=seishirou-here&color=blueviolet)
 
-⭐️ From [Danndifadila](https://github.com/Danndifadila) (◕‿◕✿)
+⭐️ From [seishirou-here](https://github.com/seishirou-here) (◕‿◕✿)
 
 </div>
