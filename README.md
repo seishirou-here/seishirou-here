@@ -1,4 +1,4 @@
-# こんにちわ! 🌸 I'm Danndi 🌸 ٩(◕‿◕｡)۶
+# こんにちわ! 🌸 I'm Seishirou 🌸 ٩(◕‿◕｡)۶
 
 I'm a Junior Front-End Developer passionate about creating beautiful and functional websites. I love turning designs into reality and continuously learning new technologies! (ﾉ ◕ ヮ ◕)ﾉ\*:･ﾟ ✧
 
