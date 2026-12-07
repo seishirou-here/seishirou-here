@@ -7,10 +7,10 @@
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/seishirou-here?style=flat-square&color=f5c2e7&labelColor=1e1e2e)](https://github.com/seishirou-here)
+[![GitHub followers](https://img.shields.io/github/followers/seishirou-here?style=flat-square&color=ebbcba&labelColor=191724)](https://github.com/seishirou-here)
 [![Years Badge](https://badges.pufler.dev/years/seishirou-here)](https://github.com/seishirou-here)
 [![Repos Badge](https://badges.pufler.dev/repos/seishirou-here)](https://github.com/seishirou-here)
-![Profile Views](https://komarev.com/ghpvc/?username=seishirou-here&color=f5c2e7&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=seishirou-here&color=ebbcba&style=flat-square)
 
 </div>
 
@@ -60,32 +60,24 @@
 
 ### 📊 GitHub Stats 🐾 `(๑•̀ㅂ•́)و✧`
 
-<div align="center">
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=seishirou-here&theme=rose_pine" alt="Shiro's Profile Details" />
+</p>
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=seishirou-here&show_icons=true&theme=catppuccin_mocha&hide_border=true&include_all_commits=true&count_private=true" alt="Shiro's GitHub Stats" />
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seishirou-here&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=6" alt="Shiro's Top Languages" />
+<p align="center">
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=seishirou-here&theme=rose_pine" alt="Shiro's GitHub Stats" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=seishirou-here&theme=rose_pine" alt="Shiro's Top Languages" />
+</p>
 
-<br/>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=seishirou-here&theme=catppuccin-mocha&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
----
-
-### 🏆 GitHub Trophies 🎀 `(つ✧ω✧)つ`
-
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=seishirou-here&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6)
-
-</div>
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com?user=seishirou-here&theme=rose-pine&hide_border=true" alt="Shiro's GitHub Streak" />
+  </a>
+</p>
 
 ---
 
-<div align="center">
-
-🌸 *Thanks for stopping by my little corner of GitHub!* `(´｡• ᵕ •｡`) ♡`  
-⭐️ From **[seishirou-here](https://github.com/seishirou-here)** `(◕‿◕✿)`
-
-</div>
+<p align="center">
+  🌸 <em>Thanks for stopping by my little corner of GitHub!</em> <code>(´｡• ᵕ •｡`) ♡</code><br/>
+  ⭐️ From <strong><a href="https://github.com/seishirou-here">seishirou-here</a></strong> <code>(◕‿◕✿)</code>
+</p>
