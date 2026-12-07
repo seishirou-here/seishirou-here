@@ -1,87 +1,91 @@
-# こんにちわ! 🌸 I'm Seishirou 🌸 ٩(◕‿◕｡)۶
-
-I'm a Junior Front-End Developer passionate about creating beautiful and functional websites. I love turning designs into reality and continuously learning new technologies! (ﾉ ◕ ヮ ◕)ﾉ\*:･ﾟ ✧
-
 <div align="center">
-  
-[![GitHub followers](https://img.shields.io/github/followers/seishirou-here?style=social)](https://github.com/seishirou-here)
+
+# 🌸 こんにちわ! I'm Shiro (Seishirou) 🍡 `(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧`
+
+✨ *Cozy Builder • 3D Web Explorer • Midnight Coder* ✨  
+🍓 Crafting interactive worlds, thoughtful tools, and learning **C++** one line at a time `(｡•̀ᴗ-)✧`
+
+<br/>
+
+[![GitHub followers](https://img.shields.io/github/followers/seishirou-here?style=flat-square&color=f5c2e7&labelColor=1e1e2e)](https://github.com/seishirou-here)
 [![Years Badge](https://badges.pufler.dev/years/seishirou-here)](https://github.com/seishirou-here)
 [![Repos Badge](https://badges.pufler.dev/repos/seishirou-here)](https://github.com/seishirou-here)
+![Profile Views](https://komarev.com/ghpvc/?username=seishirou-here&color=f5c2e7&style=flat-square)
 
 </div>
 
-## ⚔️ Skills & Tools
+---
 
-### Frontend Development
+### 🎀 About Me `( ˶ˆ꒳ˆ˵ )`
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+- 🌱 Currently leveling up in **C++ fundamentals** & **3D Web (React Three Fiber + Blender)**
+- 🚅 Building **[Shiro Station (シロ駅)](https://shiro-station.pages.dev)** — my cozy anime 3D interactive portfolio
+- 🌙 Running **Project Lumos** — personal full-cloud memos, calendar & productivity hub
+- 🎋 Beyond coding, I'm passionate about **Finance & Investment**, **Business Development**, and **Technology Trends**
+- ⛏️ Cozy side quest: surviving a *Drunk World* seed in **Terraria** `(๑˃ᴗ˂)ﻭ`
 
-### Design Tools
+---
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-### Version Control
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-
-## 📊 GitHub Stats
+### 🛠️ Tech Stack & Toys ✨ `(づ｡◕‿‿◕｡)づ`
 
 <div align="center">
-  
-![Seishirou GitHub stats](https://github-readme-stats.vercel.app/api?username=seishirou-here&show_icons=true&theme=tokyonight)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=seishirou-here&layout=compact&theme=tokyonight)
+#### 💻 Languages & Core
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=seishirou-here&theme=tokyonight)](https://git.io/streak-stats)
+#### 🎨 Frontend, 3D & Design
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+#### ☁️ Backend, Cloud & Tools
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
-## 🎮 Current Projects
+---
 
-- Building my portfolio website to showcase my development journey
-- Always working on improving my JavaScript skills through practical projects
+### 📊 GitHub Stats 🐾 `(๑•̀ㅂ•́)و✧`
 
-## 🌟 Featured Project
+<div align="center">
 
-### Bookshelf Project
+<img height="175em" src="https://github-readme-stats.vercel.app/api?username=seishirou-here&show_icons=true&theme=catppuccin_mocha&hide_border=true&include_all_commits=true&count_private=true" alt="Shiro's GitHub Stats" />
+<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seishirou-here&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=6" alt="Shiro's Top Languages" />
 
-My first major JavaScript implementation! This project helped me understand core JavaScript concepts while creating something practical and useful. It marks an important milestone in my development journey. (｀\_´)ゞ
+<br/>
 
-## 📚 I'm Currently Learning
+[![GitHub Streak](https://streak-stats.demolab.com?user=seishirou-here&theme=catppuccin-mocha&hide_border=true)](https://git.io/streak-stats)
 
-- Advancing my JavaScript skills
-- Exploring modern frontend frameworks
-- Diving deeper into responsive design principles
+</div>
 
-## 🎋 Interests
+---
 
-Beyond coding, I'm passionate about:
+### 🏆 GitHub Trophies 🎀 `(つ✧ω✧)つ`
 
-- Finance and Investment
-- Business Development
-- Technology Trends
+<div align="center">
 
-## ✉️ Let's Connect! (ﾉ ≧∀≦)ﾉ
+![](https://github-profile-trophy.vercel.app/?username=seishirou-here&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6)
 
-Feel free to reach out if you'd like to collaborate on projects or just chat about technology, finance, or business!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danndifadila-arrasikhuuna-herwanto-44b342347/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/danndi_fadila/)
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=seishirou-here&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
+</div>
 
 ---
 
 <div align="center">
-  
-### Profile Views
-![Profile Views](https://komarev.com/ghpvc/?username=seishirou-here&color=blueviolet)
 
-⭐️ From [seishirou-here](https://github.com/seishirou-here) (◕‿◕✿)
+🌸 *Thanks for stopping by my little corner of GitHub!* `(´｡• ᵕ •｡`) ♡`  
+⭐️ From **[seishirou-here](https://github.com/seishirou-here)** `(◕‿◕✿)`
 
 </div>
